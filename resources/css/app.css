@@ -1,0 +1,43 @@
+/* =============================================================
+   RESOURCES — CSS App
+   Ini adalah file CSS sumber sebelum dikompilasi Vite.
+   Compile dengan: npm run dev / npm run build
+   ============================================================= */
+
+/* Import font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* CSS Custom Properties (Design Tokens) */
+:root {
+    --color-primary:    #3b82f6;
+    --color-secondary:  #1e293b;
+    --color-success:    #10b981;
+    --color-danger:     #ef4444;
+    --color-bg:         #f8fafc;
+    --color-text:       #1e293b;
+    --color-text-muted: #64748b;
+    --font-sans:        'Inter', system-ui, sans-serif;
+    --radius:           0.5rem;
+    --shadow:           0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Reset dasar */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* Utility classes */
+.text-muted { color: var(--color-text-muted); }
+.font-bold  { font-weight: 700; }
+.mt-1       { margin-top: 0.25rem; }
+.mt-2       { margin-top: 0.5rem; }
+.mt-4       { margin-top: 1rem; }

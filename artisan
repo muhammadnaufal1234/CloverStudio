@@ -1,0 +1,31 @@
+#!/usr/bin/env php
+<?php
+
+/**
+ * ============================================================
+ * ARTISAN — CLI Tool Laravel
+ * ============================================================
+ * File ini adalah entry point untuk semua perintah Artisan CLI.
+ *
+ * Contoh penggunaan:
+ *   php artisan serve           → jalankan dev server
+ *   php artisan make:controller → buat controller baru
+ *   php artisan migrate         → jalankan migration
+ *   php artisan db:seed         → jalankan seeder
+ *   php artisan route:list      → lihat semua route
+ *   php artisan tinker          → REPL interaktif
+ * ============================================================
+ */
+
+use Symfony\Component\Console\Input\ArgvInput;
+
+define('LARAVEL_START', microtime(true));
+
+// Register Composer Autoloader
+require __DIR__.'/vendor/autoload.php';
+
+// Bootstrap aplikasi Laravel
+$app = require_once __DIR__.'/bootstrap/app.php';
+
+// Jalankan perintah Artisan dari CLI
+exit($app->handleCommand(new ArgvInput));
