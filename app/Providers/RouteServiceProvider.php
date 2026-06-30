@@ -19,5 +19,5 @@ class RouteServiceProvider extends ServiceProvider
      * Path redirect setelah login berhasil.
      * Digunakan oleh middleware 'guest' (RedirectIfAuthenticated).
      */
-    public const HOME = '/dashboard';
+    public const HOME = '/admin/dashboard';
 }

@@ -27,9 +27,9 @@ class DatabaseSeeder extends Seeder
         // ── Urutan pemanggilan penting! ────────────────────────
         // Seeder yang datanya dibutuhkan seeder lain harus duluan.
         $this->call([
-            UserSeeder::class,    // Harus pertama (data auth dasar)
-            // RoleSeeder::class,    // Contoh: seeder lainnya
-            // CategorySeeder::class,
+            UserSeeder::class,
+            TeamMemberSeeder::class,
+            PortfolioSeeder::class,
         ]);
     }
 }

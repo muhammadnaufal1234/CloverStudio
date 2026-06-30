@@ -50,6 +50,6 @@ class LoginController extends Controller
         $request->session()->regenerate();
 
         // Redirect ke halaman yang dituju sebelum login, atau ke dashboard
-        return redirect()->intended(route('dashboard'));
+        return redirect()->intended(route('admin.dashboard'));
     }
 }

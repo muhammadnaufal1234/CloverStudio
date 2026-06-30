@@ -63,6 +63,6 @@ class RegisterController extends Controller
         // ── Login Otomatis Setelah Registrasi ──────────────────
         Auth::login($user);
 
-        return redirect(route('dashboard'));
+        return redirect(route('admin.dashboard'));
     }
 }
