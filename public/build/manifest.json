@@ -1,7 +1,17 @@
 {
+  "resources/admin/css/app.css": {
+    "file": "assets/app-hyQOmP4B.css",
+    "src": "resources/admin/css/app.css",
+    "isEntry": true
+  },
   "resources/css/app.css": {
-    "file": "assets/app-C-TVerxY.css",
+    "file": "assets/app-CGjTgQkG.css",
     "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/frontend/css/app.css": {
+    "file": "assets/app-CFg9WjIu.css",
+    "src": "resources/frontend/css/app.css",
     "isEntry": true
   }
 }
